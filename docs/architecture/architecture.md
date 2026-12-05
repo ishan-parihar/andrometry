@@ -1,3 +1,8 @@
+---
+verified: "09f5f3628f1ef15a01850576bce7ccafbb8945c5"
+covers: "agent/**,agents/**,api/**,server/**,android/**,schemas/**"
+---
+
 # ANDROMETRY — Personal Context Engine for AI-Agent Alignment
 
 This is an architectural plan for building an Android-first personal tracking system that gives your AI agents reliable, low-friction access to what you are doing, where you are, how focused you are, and how your day is unfolding.
